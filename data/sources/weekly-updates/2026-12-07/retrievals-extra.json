@@ -1,0 +1,82 @@
+[
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261204-ad26db28c7a6/release-manifest.json",
+    "startedAt": "2026-12-07T01:59:09.640164+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261204-ad26db28c7a6/release-manifest.json",
+    "contentType": "application/json",
+    "lastModified": null,
+    "sha256": "3abae22354b9aaa2a925bfe16ba733879f2c1fd2a7c1571581ce013ff2c75516",
+    "bytes": 332161,
+    "retrievedAt": "2026-12-07T01:59:10.542347+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261204-ad26db28c7a6/leaderboard.csv",
+    "startedAt": "2026-12-07T01:59:09.640417+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261204-ad26db28c7a6/leaderboard.csv",
+    "contentType": "text/csv; charset=utf-8",
+    "lastModified": null,
+    "sha256": "8084c2849a5597c12ea142dd8f4c657e97d44ab0db1f654b89b18d5b4acee8a8",
+    "bytes": 11952251,
+    "retrievedAt": "2026-12-07T01:59:12.583261+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261204-ad26db28c7a6/data-dictionary",
+    "startedAt": "2026-12-07T01:59:09.640521+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261204-ad26db28c7a6/data-dictionary",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "0e42c82cae2b795f6724ae78828765c2bfe5e5fb70c6500b3006477d4bd3635b",
+    "bytes": 78543,
+    "retrievedAt": "2026-12-07T01:59:10.608810+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "startedAt": "2026-12-07T01:59:09.640604+00:00",
+    "status": 200,
+    "finalUrl": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "a7d9ad0c2c6c8d29f7db03f0c978d0520cf63cdc65971c7e189251d2b4d72934",
+    "bytes": 127076,
+    "retrievedAt": "2026-12-07T01:59:11.209032+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 3
+  },
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/Minigrid/commits?path=README.md&since=2026-11-30T00:00:00Z&per_page=5",
+    "startedAt": "2026-12-07T01:59:09.640665+00:00",
+    "status": 200,
+    "finalUrl": "https://api.github.com/repos/Farama-Foundation/Minigrid/commits?path=README.md&since=2026-11-30T00:00:00Z&per_page=5",
+    "contentType": "application/json; charset=utf-8",
+    "lastModified": "Tue, 01 Dec 2026 18:28:50 GMT",
+    "sha256": "767afb018e03694b97e0088bc9a3800d8dfa3a984b9ec707ab8055dfad5257b5",
+    "bytes": 4695,
+    "retrievedAt": "2026-12-07T01:59:10.252113+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/PettingZoo/commits?path=README.md&since=2026-11-30T00:00:00Z&per_page=5",
+    "startedAt": "2026-12-07T01:59:09.640724+00:00",
+    "status": 200,
+    "finalUrl": "https://api.github.com/repos/Farama-Foundation/PettingZoo/commits?path=README.md&since=2026-11-30T00:00:00Z&per_page=5",
+    "contentType": "application/json; charset=utf-8",
+    "lastModified": "Tue, 01 Dec 2026 18:33:38 GMT",
+    "sha256": "926e6af258e96a2489120bad43b33ffce79146082cd70144b9ded9e2fa05b212",
+    "bytes": 4711,
+    "retrievedAt": "2026-12-07T01:59:10.259751+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  }
+]

@@ -219,6 +219,32 @@ def integrate(boards, metadata, sources):
         if not r.get('rank'):e.update(reference=True,referenceLabel=bi('原站未排名','Unranked at source'))
         set_score(e,'overall',r['displayScore']);e['scores']['overall']['display']=r['displayScore'];set_score(e,'submissions',t.get('submissionCount'),digits=0);b['entries'].append(e)
 
+    # Keep public-test history separate when the organizer releases private-test results.
+    if 'arc-private.json.gz' in OVERRIDES:
+        public=b;release=OVERRIDES['arc-private.json.gz'];raw=read('arc-private.json.gz')
+        teams={t['teamId']:t for t in raw['teams']}
+        public['trackLabel']=bi('公开测试榜','Public test standings')
+        public['protocol']['budget']=bi('2026 赛季已结束，最终成绩已公布；本赛道保留原公开测试榜。计算与行动预算按竞赛规则执行。','The 2026 season has concluded and final results are published; this track preserves the public-test standings. Compute and action budgets follow competition rules.')
+        public['protocol']['links'].append(dict(label=bi('官方结果公告','Official results announcement'),url=release['publicationUrl']))
+        b=extend(public,'arc-agi3-2026-final',bi('最终榜 · 私有测试','Final · Private test'))
+        snapshot(b,'arc-private.json.gz',release['resultsPublishedAt'])
+        b['title']=bi('ARC-AGI-3 · 2026 最终榜','ARC-AGI-3 · 2026 Final')
+        b['source'].update(dataUrl=release['url'],request=release['request'],publicationUrl=release['publicationUrl'])
+        b['protocolKey']=bi('2026 赛季 · 最终私有测试榜','2026 season · Final private-test leaderboard')
+        b['columns']=[col('overall','私有测试成绩','Private test score','%'),col('submissions','提交次数','Submissions',rankable=False)]
+        b['snapshotLabel']=bi(f"{len(raw['privateLeaderboard']):,} 条最终榜记录",f"{len(raw['privateLeaderboard']):,} final leaderboard records")
+        b['protocol']['scope']=bi('2026 竞赛最终私有测试榜；与原公开测试榜、官方 Verified 榜及 Developer Preview 分开展示。','Final private-test standings for the 2026 competition, separate from the public-test standings, Verified board and Developer Preview.')
+        b['protocol']['scoring']=bi('保留 Kaggle 原始 ARC-AGI-3 私有测试成绩及原榜名次，越高越好。不合并公开测试分数。','Preserve Kaggle native ARC-AGI-3 private-test scores and source ranks; higher is better. Public-test scores are not merged.')
+        b['protocol']['budget']=bi('2026 赛季已结束；Agent 在竞赛计算与行动预算下运行，评测期间无网络访问。','The 2026 season has concluded; agents run under the competition compute/action budgets without network access during evaluation.')
+        b['protocol']['verification']=bi('Kaggle 最终榜公开响应按 teamId 关联团队；前五名、团队和成绩与 ARC Prize 官方结果公告交叉核对。','Publicly accessible Kaggle final-standings response joined by teamId; the first five ranks, teams and scores are cross-checked against the ARC Prize results announcement.')
+        b['protocol']['dates']=bi('顶部日期为主办方公布最终成绩的日期；团队最近提交时间单列，不作为成绩产生时间。','The headline date is when the organizer published final results. Team submission dates remain separate and are not score-production timestamps.')
+        metadata[b['id']].update(dateKind='dataUpdated',dateLabel=bi('最终成绩公布','Final results published'),reviewedAt=release['capturedAt'][:10])
+        for i,r in enumerate(raw['privateLeaderboard']):
+            t=teams[r['teamId']];e=dict(id='arc-final-team-'+str(r['teamId']),agent=t['teamName'],sourceRow=i,officialRank=r.get('rank'),submissionDate=t.get('lastSubmissionDate'),scores={},resultUrl=b['source']['url'],context=[context('团队 ID','Team ID',str(r['teamId'])),context('对应提交 ID','Score submission ID',str(r['submissionId']))])
+            if not r.get('rank'):e.update(reference=True,referenceLabel=bi('原站未排名','Unranked at source'))
+            set_score(e,'overall',r['displayScore']);e['scores']['overall']['display']=r['displayScore'];set_score(e,'submissions',t.get('submissionCount'),digits=0);b['entries'].append(e)
+        next(s for s in sources if s['id']=='arc')['boardIds']=[b['id'],public['id']]
+
     for b in boards:
         if b['id']=='tales':
             b['researchUse']=bi('比较语言模型在五类文字交互环境中的规划、探索与科学实验推理。','Compare planning, exploration and scientific reasoning across five text-interaction frameworks.')

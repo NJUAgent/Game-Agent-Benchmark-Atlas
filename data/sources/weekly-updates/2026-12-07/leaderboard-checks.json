@@ -1,0 +1,66 @@
+{
+  "status": "partial",
+  "sourcesChecked": 19,
+  "sourcesSucceeded": 17,
+  "checkedSourceIds": [
+    "kaggle",
+    "duellab",
+    "chessbench",
+    "starskirmish",
+    "sc2",
+    "arc",
+    "balrog",
+    "tales",
+    "orak",
+    "lmgame",
+    "videogamebench",
+    "gamebot",
+    "procgen",
+    "nethack",
+    "minerl",
+    "meltingpot",
+    "textarena",
+    "pgg",
+    "pokeagent"
+  ],
+  "updated": [
+    "SC2 AI Arena: 232 bots / 11 divisions",
+    "ARC-AGI-3: separate final private-test track, 4926 rows"
+  ],
+  "unchanged": [
+    "kaggle",
+    "starskirmish",
+    "balrog",
+    "tales",
+    "orak",
+    "lmgame",
+    "videogamebench",
+    "gamebot",
+    "procgen",
+    "nethack",
+    "minerl",
+    "meltingpot",
+    "textarena",
+    "pgg",
+    "pokeagent"
+  ],
+  "unresolved": [
+    {
+      "source": "ChessBench",
+      "reason": "All four official endpoints failed TLS/closed connection, independently confirmed in a fresh signed-out browser. Accepted 18 models / 32 setups retained.",
+      "evidence": "chessbench-retry.json"
+    },
+    {
+      "source": "DuelLab",
+      "reason": "New fixed release changes scoring_policy_id. Accepted November 24 release retained pending policy reconciliation.",
+      "evidence": "duellab-protocol-change.json"
+    }
+  ],
+  "resolvedRetries": [],
+  "publicInterfaceReport": "public-interfaces-015721.json",
+  "acceptedChanges": "accepted-score-updates.json",
+  "scoreEvidence": "score-table-checks.json",
+  "protocolEvidence": "protocol-checks.json",
+  "deadlineAdvanced": false,
+  "privacy": "No client keys, authentication headers or cookies captured. ARC response projected to leaderboard evidence only; unrelated team profile fields omitted."
+}

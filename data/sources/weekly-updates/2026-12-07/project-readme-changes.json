@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/Minigrid/commits/1806d1efd29c1dee575c63999e5c3f5e19875463",
+    "retrievedAt": "2026-12-07T02:01:36.119028+00:00",
+    "sha256": "bce9889126909c3215937b96abe5db648af3757b5ac76d5904b39f0aca83249c",
+    "status": 200,
+    "commit": "1806d1efd29c1dee575c63999e5c3f5e19875463",
+    "readmePatch": "@@ -5,7 +5,7 @@\n [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)\n \n <p align=\"center\">\n-    <a href = \"https://minigrid.farama.org/\" target = \"_blank\" > <img src=\"https://raw.githubusercontent.com/Farama-Foundation/Minigrid/main/minigrid-text.png\" width=\"500px\"/> </a>\n+    <a href = \"https://minigrid.farama.org/\" target = \"_blank\" > <img src=\"https://raw.githubusercontent.com/Farama-Foundation/Minigrid/main/readme-logo-grey.png\" width=\"500px\"/> </a>\n </p>\n \n <p align=\"center\">",
+    "result": "Only logo image URL changed; task/interface/protocol text unchanged."
+  },
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/PettingZoo/commits/2ccd421b083ed090b6940d02294252e335514205",
+    "retrievedAt": "2026-12-07T02:01:34.857651+00:00",
+    "sha256": "1185bd86b6ccafee6bc3c0283205d0b81701e2d1c1dd044b33a9c9f32a61995d",
+    "status": 200,
+    "commit": "2ccd421b083ed090b6940d02294252e335514205",
+    "readmePatch": "@@ -1,7 +1,7 @@\n [![Python](https://img.shields.io/pypi/pyversions/pettingzoo.svg)](https://badge.fury.io/py/pettingzoo) [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](https://pre-commit.com/) [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)\n \n <p align=\"center\">\n-    <a href = \"https://pettingzoo.farama.org/\" target = \"_blank\"><img src=\"https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/master/pettingzoo-text.png\" width=\"500px\"/> </a>\n+    <a href = \"https://pettingzoo.farama.org/\" target = \"_blank\"><img src=\"https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/main/readme-logo-grey.png\" width=\"500px\"/> </a>\n </p>\n \n PettingZoo is a Python library for conducting research in multi-agent reinforcement learning, akin to a multi-agent version of [Gymnasium](https://github.com/Farama-Foundation/Gymnasium).",
+    "result": "Only logo image URL changed; task/interface/protocol text unchanged."
+  }
+]

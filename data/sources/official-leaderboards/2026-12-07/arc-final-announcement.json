@@ -1,0 +1,51 @@
+{
+  "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+  "publishedAt": "2026-12-04",
+  "retrievedAt": "2026-12-07T01:59:11.209032+00:00",
+  "sourceSha256": "a7d9ad0c2c6c8d29f7db03f0c978d0520cf63cdc65971c7e189251d2b4d72934",
+  "scope": "ARC-AGI-3 final private-test score prizes, not ARC-AGI-2 or the paper track",
+  "rows": [
+    [
+      "Place",
+      "Score prize",
+      "Team",
+      "Private score",
+      "Sources"
+    ],
+    [
+      "1st",
+      "$40k",
+      "Tufa Labs",
+      "72.56%",
+      "Code · Writeup · Interview"
+    ],
+    [
+      "2nd",
+      "$15k",
+      "Yi-Chia Chen @ Fields Model",
+      "71.16%",
+      "Code · Writeup · Interview"
+    ],
+    [
+      "3rd",
+      "$10k",
+      "NVARC3",
+      "59.30%",
+      "Code · Writeup"
+    ],
+    [
+      "4th",
+      "$5k",
+      "xz",
+      "56.68%",
+      "Code · Writeup"
+    ],
+    [
+      "5th",
+      "$5k",
+      "Grigoriy Zatravkin & co",
+      "55.67%",
+      "Code · Writeup"
+    ]
+  ]
+}

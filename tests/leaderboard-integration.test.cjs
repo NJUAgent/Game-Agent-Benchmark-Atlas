@@ -43,3 +43,13 @@ test('results precede folded protocols, pagination covers all rows and alternate
  const source=render('?arenaBoard=chessbench-all');assert.match(source,/>原榜名次<\/th>/);
  assert.doesNotMatch(render('?arenaBoard=duellab-gamebench2'),/<option value="playable"/);
 });
+
+test('ARC final private standings stay separate and match native rows and organizer winners',()=>{
+ const b=board('arc-agi3-2026-final'),r=raw('arc-private.json.gz'),teams=new Map(r.teams.map(t=>[t.teamId,t]));
+ assert.equal(b.entries.length,4926);assert.deepEqual(data.sources.find(s=>s.id==='arc').boardIds,[b.id,'arc-agi3-2026']);
+ b.entries.forEach((e,i)=>{const row=r.privateLeaderboard[i],t=teams.get(row.teamId);assert.equal(e.agent,t.teamName);assert.equal(e.scores.overall.display,row.displayScore);assert.equal(e.officialRank,row.rank??null);assert.equal(e.submissionDate,t.lastSubmissionDate);assert.equal(e.scores.submissions.value,t.submissionCount);assert.equal(!!e.reference,!row.rank);});
+ assert.equal(b.source.pageUpdatedAt,'2026-12-04');assert.equal(data.boardMetadata[b.id].dateLabel.en,'Final results published');
+ assert.deepEqual(rank(b).slice(0,5).map(e=>[e.agent,e.scores.overall.display]),[['Tufa Labs','72.56'],['Yi-Chia Chen @ Fields Model','71.16'],['NVARC3','59.30'],['xz','56.68'],['Grigoriy Zatravkin & co','55.67']]);
+ const ids=[];for(let page=1;page<=99;page++)ids.push(...[...render('?arenaBoard='+b.id+'&arenaPage='+page).matchAll(/data-score-detail="([^"]+)"/g)].map(m=>m[1]));assert.equal(ids.length,4926);assert.equal(new Set(ids).size,4926);
+ assert.match(render('?arenaBoard='+b.id,'en'),/Final results published/);assert.notEqual(b.source.evidenceFile,board('arc-agi3-2026').source.evidenceFile);
+});

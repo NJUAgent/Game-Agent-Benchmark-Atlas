@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://balrogai.com/submit.html",
+    "retrievedAt": "2026-12-07T01:57:51.066450+00:00",
+    "sha256": "930b1b6a68b43a7f7d48cd0275a0183ee03e2d7404fb97c4e0ce513030675a03",
+    "status": 200,
+    "source": "BALROG",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/krafton-ai/Orak/release/docs/submission_guideline.md",
+    "retrievedAt": "2026-12-07T01:58:02.415066+00:00",
+    "sha256": "d84358d6934e68574298940f5a0c59d4bb24118eeb0154f2a208b2a0708a5eaa",
+    "status": 200,
+    "source": "Orak",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://benchmarks.duellab.org/methodology",
+    "retrievedAt": "2026-12-07T01:57:51.509750+00:00",
+    "sha256": "f82e3892661b0c13a15e30cd3daf499838bd67d20e98a50c4e6cd68f6048ac54",
+    "status": 200,
+    "source": "DuelLab",
+    "result": "Protocol changed from recorded_request_aliases_official_qualification_v19 to confirmed_timeout_v2_official_qualification_v20. Candidate held; accepted November 24 scores and protocol preserved.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "url": "https://aiarena.net/wiki/ladders/",
+    "retrievedAt": "2026-12-07T01:57:52.350653+00:00",
+    "sha256": "28b1f21da1a8d899ec3f1145ba60aa8b57fd8c8344778e310c031b7aeec689e9",
+    "status": 200,
+    "source": "SC2 AI Arena",
+    "result": "Official rules byte-identical; mirror remains 2026 Season 2, now 232 bots across 11 divisions. Source result date unknown; mirror sync is separate.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://arcprize.org/competitions/2026/arc-agi-3",
+    "retrievedAt": "2026-12-07T01:57:52.805613+00:00",
+    "sha256": "ab666c6b95166ae384a1d926714309ff96e97f8c5c7522618a925e6c98e4ebc2",
+    "status": 200,
+    "source": "ARC-AGI-3",
+    "result": "Final private-test standings published December 4; independent track cross-checked against organizer top five. Accepted public-test results preserved.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/microsoft/tale-suite/main/README.md",
+    "retrievedAt": "2026-12-07T01:58:02.597345+00:00",
+    "sha256": "de589d7239fc9bb3f0252f502026449b2c75fd75dd027b34313eb6231182f8e9",
+    "status": 200,
+    "source": "TALES",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://huggingface.co/spaces/lmgame/lmgame_bench/raw/main/data_visualization.py",
+    "retrievedAt": "2026-12-07T01:58:01.730882+00:00",
+    "sha256": "11f5d56996d19ecda68d0e45787a80e826a5b94ae855a5e5f09c20d74ccc5c72",
+    "status": 200,
+    "source": "LMGame-Bench",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://antimlabs.com/vgbench",
+    "retrievedAt": "2026-12-07T01:57:53.595979+00:00",
+    "sha256": "3e595b0bfad23d4aa4442f54dd61533ff897b880d6343ce54530e5c93bb28fd7",
+    "status": 200,
+    "source": "VideoGameBench",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://visual-ai.github.io/gamebot/",
+    "retrievedAt": "2026-12-07T01:57:54.207306+00:00",
+    "sha256": "83d03900190eaff54964bbecf0307f3209287af2a87ffecc483f36e045871db0",
+    "status": 200,
+    "source": "GAMEBoT",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition",
+    "retrievedAt": "2026-12-07T01:57:59.709248+00:00",
+    "sha256": "b59c3846b800465f98d88937783c769df69da3eddcc92ca31b0539e63687a3c1",
+    "status": 200,
+    "source": "Procgen 2020",
+    "result": "Current official page retains protocol clauses: normalized returns; fixed number of environment interactions. Scores independently compared; track boundaries preserved.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "url": "https://nethackchallenge.com/report.html",
+    "retrievedAt": "2026-12-07T01:57:55.160106+00:00",
+    "sha256": "82fb5c5663683fd294accf2d255e2a8a5e3f4a79998bd2fd3ef798a127e4ef02",
+    "status": 200,
+    "source": "NetHack 2021",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition",
+    "retrievedAt": "2026-12-07T01:58:01.180165+00:00",
+    "sha256": "27c776139ff16bbe23c23443bc3c271b872724011d3c815d6e897564ae56b3eb",
+    "status": 200,
+    "source": "MineRL 2021",
+    "result": "Current official page retains protocol clauses: 8,000,000; auxiliary rewards. Scores independently compared; track boundaries preserved.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023",
+    "retrievedAt": "2026-12-07T01:57:59.092924+00:00",
+    "sha256": "4bfd1d78a6a709e375dc9fe989c124fef2b6d1def4e54499881dc16fba6fe88e",
+    "status": 200,
+    "source": "Melting Pot 2023",
+    "result": "Current official page retains protocol clauses: focal per-capita; MP2.0; four diverse environments. Scores independently compared; track boundaries preserved.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lechmazur/pgg_bench/main/README.md",
+    "retrievedAt": "2026-12-07T01:57:59.876304+00:00",
+    "sha256": "865184383e0ea5bd2cc1c4b640427043a728f855421a3f1047b7bfa5c2b48f7f",
+    "status": 200,
+    "source": "PGG",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://pokeagent.github.io/track1.html",
+    "retrievedAt": "2026-12-07T01:58:00.258948+00:00",
+    "sha256": "a264b6c77bb924d5552f2abfd9d23c53897b3fddd241560f37f6ab758149822d",
+    "status": 200,
+    "source": "PokeAgent 2025",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "retrievedAt": "2026-12-07T01:57:51.805143+00:00",
+    "sha256": "6f96785ce02e64a6eda52496a8694a6737b47d50f21d3c2a490b0c5d7cf473b0",
+    "status": 200,
+    "source": "StarSkirmish",
+    "result": "Current protocol response byte-identical to previous verified check. Existing configuration, metrics and track boundaries preserved.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "ChessBench",
+    "status": "failed",
+    "result": "All four official URLs closed TLS connections in HTTP requests and a fresh signed-out browser. Accepted protocol and 18-model / 32-setup data retained.",
+    "evidence": "chessbench-retry.json"
+  }
+]

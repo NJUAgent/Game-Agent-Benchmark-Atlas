@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "checkedAt": "2026-12-07T02:06:24.674187+00:00",
+  "collection": "Existing unified literature catalog",
+  "collectionSha256": "4e2bf8bad0f14de92b3b112826b3df364c7ac1f8c16829d3941184f7874d0277",
+  "collectionRecords": 364,
+  "publicCatalogRecords": 363,
+  "comparedBibliographicFields": [
+    "id",
+    "short",
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "category",
+    "game",
+    "source_url",
+    "verified_source_url"
+  ],
+  "changedBibliographicRecords": [],
+  "sharedRecords": 363,
+  "newEvaluationResources": 0,
+  "duplicateIds": 0,
+  "excluded": [
+    {
+      "id": "SURVEY364",
+      "title": "Towards Generalist Game Players: An Investigation of Foundation Models in the Game Multiverse",
+      "source": "https://arxiv.org/abs/2605.09965",
+      "reason": "Official abstract identifies a survey, without a new evaluation resource."
+    }
+  ],
+  "exclusionEvidence": {
+    "url": "https://arxiv.org/abs/2605.09965",
+    "retrievedAt": "2026-12-07T01:58:00.388914+00:00",
+    "sha256": "1240858c6e4b58d14798c81ce2fb543a868629d19825f5d1cb6946a3e630b1a0",
+    "status": 200
+  },
+  "protocolChecks": [
+    {
+      "id": "MiniGrid",
+      "url": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/master/README.md",
+      "retrievedAt": "2026-12-07T01:58:00.833259+00:00",
+      "sha256": "15a9fb290ca19f4a6b32fb78dbb3778a2a4d1d2553aca43ba00310bddfb43721",
+      "status": 200,
+      "result": "README logo change only; official commit patch checked. Existing protocol and game associations retained.",
+      "wholeResponseUnchanged": false,
+      "evidence": "project-readme-changes.json"
+    },
+    {
+      "id": "Crafter",
+      "url": "https://raw.githubusercontent.com/danijar/crafter/main/README.md",
+      "retrievedAt": "2026-12-07T01:58:00.813302+00:00",
+      "sha256": "cc09873f584c2bcfcface362f0eb386121b1bb14d02d13b0ec67ba8bb0bf8c47",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "ScienceWorld",
+      "url": "https://raw.githubusercontent.com/allenai/ScienceWorld/main/README.md",
+      "retrievedAt": "2026-12-07T01:58:00.891783+00:00",
+      "sha256": "2cdb71716ca2b4b6a34bdadf67f4673b511e489bb2c4143fe0b6be6a5aef7d73",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "TextArena",
+      "url": "https://raw.githubusercontent.com/TextArena/TextArena/main/README.md",
+      "retrievedAt": "2026-12-07T01:58:00.980124+00:00",
+      "sha256": "986b0cf8dfdabd11a699f1bcb2bbf2ecac10b5394309332a946239c4a87982b0",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "OpenSpiel",
+      "url": "https://openspiel.readthedocs.io/en/latest/api_reference.html",
+      "retrievedAt": "2026-12-07T01:58:02.304297+00:00",
+      "sha256": "99c0e96a5c3fedfacaf38b6dbafd298f3ddfcb8834c92598adfd03dc2e53cdfb",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "PettingZoo",
+      "url": "https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/master/README.md",
+      "retrievedAt": "2026-12-07T01:58:01.588243+00:00",
+      "sha256": "9d90cf372ce9680fbcb92ec71cb26b4f1a73774598133b187356a137b01ecc21",
+      "status": 200,
+      "result": "README logo change only; official commit patch checked. Existing protocol and game associations retained.",
+      "wholeResponseUnchanged": false,
+      "evidence": "project-readme-changes.json"
+    }
+  ],
+  "runtimeEvaluationExecuted": false,
+  "synchronization": "Build and 64 tests passed. Existing catalog, themes, game associations and filter data unchanged; 385 archives and 464 task units retained."
+}

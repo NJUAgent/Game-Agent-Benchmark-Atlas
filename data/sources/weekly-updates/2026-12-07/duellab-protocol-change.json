@@ -1,0 +1,18 @@
+{
+  "source": "DuelLab GameBench 2",
+  "status": "held-protocol-change",
+  "candidateRelease": "gb2-20261204-ad26db28c7a6",
+  "candidateResultsDate": "2026-12-04T08:06:44Z",
+  "candidateModels": 132,
+  "candidateConfigurations": 353,
+  "acceptedRelease": "gb2-20261124-ddeb638de3d9",
+  "policyDifferences": {
+    "scoring_policy_id": {
+      "accepted": "recorded_request_aliases_official_qualification_v19",
+      "candidate": "confirmed_timeout_v2_official_qualification_v20"
+    }
+  },
+  "candidateCsvHashValidated": true,
+  "acceptedSnapshotsAndDatesPreserved": true,
+  "reason": "Scoring policy changed; do not replace accepted scores with a different protocol. Candidate release requires separate version-aware review."
+}

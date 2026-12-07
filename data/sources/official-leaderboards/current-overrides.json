@@ -12,11 +12,11 @@
     "sourceSha256": "b3f1b315bec276aaf7d5e6eb8e5508383606ec972d22f998606b08b8fef95f29"
   },
   "sc2-recap.json": {
-    "path": "data/sources/official-leaderboards/2026-11-30/sc2-recap.json",
-    "capturedAt": "2026-11-30T02:05:00.504071+00:00",
+    "path": "data/sources/official-leaderboards/2026-12-07/sc2-recap.json",
     "url": "https://aiarenarecap.com/api/ladder.json",
-    "sourceSha256": "13d6e4e4d7c2098463883fe3f1fb5ea8abd5f78418c9eace71ce66e732551417",
-    "mirrorSyncedAt": "2026-11-30T02:04:00Z",
+    "capturedAt": "2026-12-07T01:57:52.774876+00:00",
+    "sourceSha256": "ce385cbf3d996c1d0232c71a8c324980baf6ff64db32c170a377b04eaa7408f4",
+    "mirrorSyncedAt": "2026-12-07T01:57:00Z",
     "mirrorSyncedAtPrecision": "minute; rendered source page"
   },
   "kaggle-meta.json": {
@@ -334,5 +334,19 @@
     "capturedAt": "2026-11-10T02:27:34.437Z",
     "sourceSha256": "2fdc6a16dae60d43a2ff059e49fce66e3c4033335730346cff4e6567e898447b",
     "serialization": "Decoded public JSON serialized with two-space indentation"
+  },
+  "arc-private.json.gz": {
+    "path": "data/sources/official-leaderboards/2026-12-07/arc-private.json.gz",
+    "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard",
+    "request": {
+      "competitionId": 133468,
+      "leaderboardType": "private"
+    },
+    "capturedAt": "2026-12-07T01:59:19.186Z",
+    "sourceSha256": "64311e6525660a020492e43ee5ffcf1448eff39d99dc5bd378368c69aaadf2a7",
+    "hashScope": "Projected privateLeaderboard and public team identity/submission fields",
+    "resultsPublishedAt": "2026-12-04",
+    "publicationUrl": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "publicationEvidenceFile": "data/sources/official-leaderboards/2026-12-07/arc-final-announcement.json"
   }
 }

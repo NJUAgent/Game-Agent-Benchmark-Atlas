@@ -1,0 +1,34 @@
+{
+  "requests": [
+    {
+      "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard",
+      "request": {
+        "competitionId": 133468,
+        "leaderboardType": "public"
+      },
+      "status": 200,
+      "checkedAt": "2026-12-07T01:59:17.924Z",
+      "publicRows": 4926,
+      "privateRows": 4926,
+      "publicSha256": "a4c196e1471bc3178f8c6c2786d8deb9768c2da66b70baf0926d26630482b39c",
+      "privateSha256": "8fe74fd7b074a322ed2622b311c419887bf3320ab0d97b6ada3510eb1b179e7e",
+      "teamMapSha256": "497b636a4e42a2c5f839d85971523730d8ee6efceeacac3eb8884fa66d2e1173"
+    },
+    {
+      "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard",
+      "request": {
+        "competitionId": 133468,
+        "leaderboardType": "private"
+      },
+      "status": 200,
+      "checkedAt": "2026-12-07T01:59:19.186Z",
+      "publicRows": 4926,
+      "privateRows": 4926,
+      "publicSha256": "a4c196e1471bc3178f8c6c2786d8deb9768c2da66b70baf0926d26630482b39c",
+      "privateSha256": "8fe74fd7b074a322ed2622b311c419887bf3320ab0d97b6ada3510eb1b179e7e",
+      "teamMapSha256": "497b636a4e42a2c5f839d85971523730d8ee6efceeacac3eb8884fa66d2e1173"
+    }
+  ],
+  "result": "Both requests return identical public/private score arrays and team maps. Public rows equal accepted capture; final private top five match organizer announcement.",
+  "announcementEvidence": "data/sources/official-leaderboards/2026-12-07/arc-final-announcement.json"
+}

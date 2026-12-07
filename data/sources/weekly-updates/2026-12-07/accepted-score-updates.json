@@ -1,0 +1,36 @@
+{
+  "status": "accepted-independent-sources",
+  "sources": [
+    {
+      "source": "SC2 AI Arena",
+      "season": "2026 Season 2",
+      "previousBots": 210,
+      "bots": 232,
+      "divisions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "mirrorSyncedAt": "2026-12-07T01:57:00Z",
+      "resultUpdatedAt": null,
+      "validation": "Official rules unchanged; preserve source ranks and missing statistics without zero filling."
+    },
+    {
+      "source": "ARC-AGI-3 final private-test standings",
+      "rows": 4926,
+      "resultsPublishedAt": "2026-12-04",
+      "crossCheck": "Private standings identical across public/private requests; team maps identical. Top five team names, ranks and exact scores match organizer announcement.",
+      "publicScoresPreserved": true,
+      "publicationEvidence": "data/sources/official-leaderboards/2026-12-07/arc-final-announcement.json"
+    }
+  ],
+  "unrelatedBoardsPreserved": true
+}
