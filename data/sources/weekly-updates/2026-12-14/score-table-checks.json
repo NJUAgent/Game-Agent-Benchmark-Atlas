@@ -1,0 +1,189 @@
+[
+  {
+    "source": "leaderboard-table-LLM",
+    "url": "https://balrogai.com/",
+    "retrievedAt": "2026-12-14T02:02:13.231292+00:00",
+    "sha256": "9d14a3ad953686cc3ce03ef5b73e8bdcbc5dc4f464299449556d1107cd99deec",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 40,
+    "comparedTableSha256": "a56440541e4473309eac32c93f9e4772beec7ba71fdbdc933343e066baba9c45",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "leaderboard-table-VLM",
+    "url": "https://balrogai.com/",
+    "retrievedAt": "2026-12-14T02:02:13.231292+00:00",
+    "sha256": "9d14a3ad953686cc3ce03ef5b73e8bdcbc5dc4f464299449556d1107cd99deec",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 11,
+    "comparedTableSha256": "9a20828b5e236d4383e97ab7c2cad149a792b02d76fa5bbb935242429030aabc",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "performance-table-leaderboard",
+    "url": "https://krafton-ai.github.io/orak-leaderboard/",
+    "retrievedAt": "2026-12-14T02:02:12.713471+00:00",
+    "sha256": "3ada8f0f812ba3876e5d80ac053b79531cd463f4cfae57c9ef45c834b5fb0953",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 21,
+    "comparedTableSha256": "83c0debf067cb500e9f09bf16c7d503d76d9ea52b660c147f710c6245a27c105",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "performance-table-arena",
+    "url": "https://krafton-ai.github.io/orak-leaderboard/",
+    "retrievedAt": "2026-12-14T02:02:12.713471+00:00",
+    "sha256": "3ada8f0f812ba3876e5d80ac053b79531cd463f4cfae57c9ef45c834b5fb0953",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 8,
+    "comparedTableSha256": "3df0574692c17f1a55866d5aed8d12308861154477335668e01a1268985e1e7a",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "lmgame-rendered",
+    "url": "https://lmgame-lmgame-bench.hf.space/",
+    "retrievedAt": "2026-12-14T02:02:17.382162+00:00",
+    "sha256": "375dac17b96396c9facadee371331f253c19e98983d9042499db84c51900f62b",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 25,
+    "comparedTableSha256": "79ae61a54db3189c3f4a202a77e56fcfb90dbd3b3ed54f8e132f68404a4c47ef",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "vgbench",
+    "url": "https://antimlabs.com/vgbench",
+    "retrievedAt": "2026-12-14T02:02:16.213355+00:00",
+    "sha256": "259dfccc34573179b507c023eee61cc3219da72c967a3caf0684d4f67016ad03",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 4,
+    "comparedTableSha256": "881c7d629f2f1217ed5d9f1f944529b9858dc3982462c1aa4d682d7cda36c0eb",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "gamebot",
+    "url": "https://visual-ai.github.io/gamebot/",
+    "retrievedAt": "2026-12-14T02:02:15.249131+00:00",
+    "sha256": "83d03900190eaff54964bbecf0307f3209287af2a87ffecc483f36e045871db0",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 18,
+    "comparedTableSha256": "6d7efd82e42e751e79c0648f7422aa1dc9b2ed11620fb7fb19e7b928c3976680",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "procgen-generalization",
+    "url": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition/leaderboards?challenge_leaderboard_extra_id=469&challenge_round_id=662",
+    "retrievedAt": "2026-12-14T02:02:17.232948+00:00",
+    "sha256": "e347e0cbe4d176010ff46aa7b90cd8abb6335c55584d73f9a03a14189f1ab509",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 12,
+    "comparedTableSha256": "b55c2004008fcc9fc909c0c95261faba8a571ea18c80da7b3bbdc4a6f47be29c",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [
+      7
+    ],
+    "excludedColumnReason": "Decorative submission trend only; all ranks, scores, dates and identity cells compared."
+  },
+  {
+    "source": "nethack-overall",
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-the-nethack-challenge/leaderboards?challenge_leaderboard_extra_id=969&challenge_round_id=911",
+    "retrievedAt": "2026-12-14T02:02:17.800828+00:00",
+    "sha256": "e9049dd27f0de3e7be005d8ea81d5d43173aae452c7467e90d819677ee34d628",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 18,
+    "comparedTableSha256": "e22c01338568846c5bc42183cb9902240eb24f0a34526c3a244735cb466e555f",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [
+      10
+    ],
+    "excludedColumnReason": "Decorative submission trend only; all ranks, scores, dates and identity cells compared."
+  },
+  {
+    "source": "meltingpot-generalization",
+    "url": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023/leaderboards?challenge_leaderboard_extra_id=1319&challenge_round_id=1295",
+    "retrievedAt": "2026-12-14T02:02:19.417616+00:00",
+    "sha256": "973afeedea66df09d9939f1c5350c92043d388b827d7df5d3c19397d966f64ff",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 26,
+    "comparedTableSha256": "87f696ed69ec044225239222390767dd8c48d1a80c5e0b099190fb17a582a86c",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [
+      7
+    ],
+    "excludedColumnReason": "Decorative submission trend only; all ranks, scores, dates and identity cells compared."
+  },
+  {
+    "source": "minerl",
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition/leaderboards",
+    "retrievedAt": "2026-12-14T02:02:19.699569+00:00",
+    "sha256": "6ed23862fd735bebc968d0950e30a85c60098b05044052c8d65a0dc71ec4f942",
+    "status": 200,
+    "result": "unchanged",
+    "rowsIncludingHeader": 13,
+    "comparedTableSha256": "8923e7daf98bd4cf69169a15a4b4887125abcfa26b6d324785d5aed2aa0544ab",
+    "normalization": "Ignore whitespace within individual text cells; retain row/column boundaries.",
+    "excludedColumns": [
+      7
+    ],
+    "excludedColumnReason": "Decorative submission trend only; all ranks, scores, dates and identity cells compared."
+  },
+  {
+    "source": "StarSkirmish",
+    "url": "https://starskirmish.com/bench/v0-2/data.js?v=967d33a",
+    "retrievedAt": "2026-12-14T02:02:14.120799+00:00",
+    "sha256": "2744d315ce7e0840ebc28bf2b7ce75617c102e11ae83c13152a10b2d22e4fa9b",
+    "status": 200,
+    "result": "unchanged",
+    "comparison": "Current whole response byte-identical to previous live check."
+  },
+  {
+    "source": "PGG",
+    "url": "https://raw.githubusercontent.com/lechmazur/pgg_bench/main/README.md",
+    "retrievedAt": "2026-12-14T02:02:18.415144+00:00",
+    "sha256": "865184383e0ea5bd2cc1c4b640427043a728f855421a3f1047b7bfa5c2b48f7f",
+    "status": 200,
+    "result": "unchanged",
+    "comparison": "Current whole response byte-identical to previous live check."
+  },
+  {
+    "source": "PokeAgent battles",
+    "url": "https://pokeagent.github.io/leaderboard/track1_qualifying.json",
+    "retrievedAt": "2026-12-14T02:02:19.431546+00:00",
+    "sha256": "06dbadf75322ea32ac58c9202df2297667bb46420498669410985022d5d3677d",
+    "status": 200,
+    "result": "unchanged",
+    "comparison": "Current whole response byte-identical to previous live check."
+  },
+  {
+    "source": "PokeAgent speedrunning",
+    "url": "https://pokeagent.github.io/leaderboard/speedrunning.json",
+    "retrievedAt": "2026-12-14T02:02:19.519103+00:00",
+    "sha256": "52d9620c26725249683727bba00f3faaa250fe224dc9d5d89566d56ef0e8ff65",
+    "status": 200,
+    "result": "unchanged",
+    "comparison": "Current whole response byte-identical to previous live check."
+  }
+]

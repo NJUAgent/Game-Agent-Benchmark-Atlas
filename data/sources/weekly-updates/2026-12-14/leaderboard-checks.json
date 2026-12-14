@@ -1,0 +1,70 @@
+{
+  "status": "partial",
+  "sourcesChecked": 19,
+  "sourcesSucceeded": 16,
+  "checkedSourceIds": [
+    "kaggle",
+    "duellab",
+    "chessbench",
+    "starskirmish",
+    "sc2",
+    "arc",
+    "balrog",
+    "tales",
+    "orak",
+    "lmgame",
+    "videogamebench",
+    "gamebot",
+    "procgen",
+    "nethack",
+    "minerl",
+    "meltingpot",
+    "textarena",
+    "pgg",
+    "pokeagent"
+  ],
+  "updated": [
+    "SC2 AI Arena: 239 bots / 12 divisions"
+  ],
+  "unchanged": [
+    "kaggle",
+    "starskirmish",
+    "arc",
+    "balrog",
+    "orak",
+    "lmgame",
+    "videogamebench",
+    "gamebot",
+    "procgen",
+    "nethack",
+    "minerl",
+    "meltingpot",
+    "textarena",
+    "pgg",
+    "pokeagent"
+  ],
+  "unresolved": [
+    {
+      "source": "DuelLab",
+      "reason": "December 12 release uses a different scoring policy from accepted November 24 release. Old scores/date retained.",
+      "evidence": "duellab-protocol-change.json"
+    },
+    {
+      "source": "ChessBench",
+      "reason": "Four official endpoints fail HTTP/TLS and fresh signed-out browser checks; accepted 18-model/32-setup snapshot retained.",
+      "evidence": "chessbench-retry.json"
+    },
+    {
+      "source": "TALES",
+      "reason": "New configuration and action/seed/budget distinctions require version-aware import. Accepted 40-row snapshot retained.",
+      "evidence": "tales-candidate-review.json"
+    }
+  ],
+  "resolvedRetries": [],
+  "publicInterfaceReport": "public-interfaces-020159.json",
+  "acceptedChanges": "accepted-score-updates.json",
+  "scoreEvidence": "score-table-checks.json",
+  "protocolEvidence": "protocol-checks.json",
+  "deadlineAdvanced": false,
+  "privacy": "No client keys, authentication headers or cookies captured. ARC response projected to leaderboard evidence only; unrelated team profile fields omitted."
+}

@@ -1,0 +1,106 @@
+{
+  "status": "partial",
+  "checkedAt": "2026-12-14T02:05:50.151749+00:00",
+  "collection": "Existing unified literature catalog",
+  "collectionSha256": "4e2bf8bad0f14de92b3b112826b3df364c7ac1f8c16829d3941184f7874d0277",
+  "collectionRecords": 364,
+  "publicCatalogRecords": 363,
+  "comparedBibliographicFields": [
+    "id",
+    "short",
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "category",
+    "game",
+    "source_url",
+    "verified_source_url"
+  ],
+  "changedBibliographicRecords": [],
+  "sharedRecords": 363,
+  "newEvaluationResources": 0,
+  "duplicateIds": 0,
+  "excluded": [
+    {
+      "id": "SURVEY364",
+      "title": "Towards Generalist Game Players: An Investigation of Foundation Models in the Game Multiverse",
+      "source": "https://arxiv.org/abs/2605.09965",
+      "reason": "Official abstract identifies a survey, without a new evaluation resource."
+    }
+  ],
+  "exclusionEvidence": {
+    "url": "https://arxiv.org/abs/2605.09965",
+    "retrievedAt": "2026-12-14T02:02:19.640403+00:00",
+    "sha256": "1240858c6e4b58d14798c81ce2fb543a868629d19825f5d1cb6946a3e630b1a0",
+    "status": 200
+  },
+  "protocolChecks": [
+    {
+      "id": "MiniGrid",
+      "url": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/master/README.md",
+      "retrievedAt": "2026-12-14T02:02:19.995401+00:00",
+      "sha256": "adbe5e7619ad8d4611fa1cc5fc610f895b194a4fdb9df22f6458f628977e18bc",
+      "status": 200,
+      "result": "Light/dark logo markup changed only; commit patch reviewed. Protocol and game associations unchanged.",
+      "wholeResponseUnchanged": false,
+      "evidence": "project-readme-changes.json"
+    },
+    {
+      "id": "Crafter",
+      "url": "https://raw.githubusercontent.com/danijar/crafter/main/README.md",
+      "retrievedAt": "2026-12-14T02:02:19.986321+00:00",
+      "sha256": "cc09873f584c2bcfcface362f0eb386121b1bb14d02d13b0ec67ba8bb0bf8c47",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "ScienceWorld",
+      "url": "https://raw.githubusercontent.com/allenai/ScienceWorld/main/README.md",
+      "retrievedAt": "2026-12-14T02:02:20.048359+00:00",
+      "sha256": "2cdb71716ca2b4b6a34bdadf67f4673b511e489bb2c4143fe0b6be6a5aef7d73",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "TextArena",
+      "url": "https://raw.githubusercontent.com/TextArena/TextArena/main/README.md",
+      "retrievedAt": "2026-12-14T02:02:20.270280+00:00",
+      "sha256": "986b0cf8dfdabd11a699f1bcb2bbf2ecac10b5394309332a946239c4a87982b0",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "OpenSpiel",
+      "url": "https://openspiel.readthedocs.io/en/latest/api_reference.html",
+      "retrievedAt": "2026-12-14T02:02:20.991935+00:00",
+      "sha256": "99c0e96a5c3fedfacaf38b6dbafd298f3ddfcb8834c92598adfd03dc2e53cdfb",
+      "status": 200,
+      "result": "Current official protocol documentation byte-identical to previous verified check; existing task, metric, version and game associations retained.",
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "PettingZoo",
+      "url": "https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/master/README.md",
+      "retrievedAt": "2026-12-14T02:02:20.220581+00:00",
+      "sha256": "dbb3a2b6d425b5727e2c975e28644178016609339697e708c2a28226c838b297",
+      "status": 200,
+      "result": "Light/dark logo markup changed only; commit patch reviewed. Protocol and game associations unchanged.",
+      "wholeResponseUnchanged": false,
+      "evidence": "project-readme-changes.json"
+    }
+  ],
+  "runtimeEvaluationExecuted": false,
+  "synchronization": "No bibliographic changes; existing catalog/tasks/game/theme/filter records preserved. TALES protocol mapping pending; stream completion not advanced.",
+  "collectionStatus": "complete-no-new-evaluation-resources",
+  "unresolved": [
+    {
+      "source": "TALES",
+      "reason": "Official project now documents action-tool configurations and different seed/action budgets; these have not yet been mapped into existing task/protocol records. Preserve current records pending reconciliation.",
+      "evidence": "tales-candidate-review.json"
+    }
+  ]
+}

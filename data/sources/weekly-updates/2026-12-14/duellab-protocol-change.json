@@ -1,0 +1,18 @@
+{
+  "source": "DuelLab GameBench 2",
+  "status": "held-protocol-change",
+  "candidateRelease": "gb2-20261212-c79058b7ec9c",
+  "candidateResultsDate": "2026-12-12T18:06:28Z",
+  "candidateModels": 137,
+  "candidateConfigurations": 366,
+  "acceptedRelease": "gb2-20261124-ddeb638de3d9",
+  "policyDifferences": {
+    "scoring_policy_id": {
+      "accepted": "recorded_request_aliases_official_qualification_v19",
+      "candidate": "confirmed_timeout_v2_official_qualification_v20"
+    }
+  },
+  "candidateCsvHashValidated": true,
+  "acceptedSnapshotsAndDatesPreserved": true,
+  "reason": "New scoring policy retains confirmed timeouts only after confirming replay; match inclusion differs from the accepted release. Hold candidate scores rather than overwrite a different protocol."
+}

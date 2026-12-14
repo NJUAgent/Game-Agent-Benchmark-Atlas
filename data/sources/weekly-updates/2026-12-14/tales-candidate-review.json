@@ -1,0 +1,16 @@
+{
+  "source": "TALES",
+  "status": "held-configuration-change",
+  "candidateConfigurations": 76,
+  "acceptedConfigurations": 40,
+  "referenceRows": [
+    "Walkthrough"
+  ],
+  "overviewAndDetailedScoresAgree": true,
+  "longHorizonScope": "Separate Jericho-only 100/500-step comparison; not a complete five-framework aggregate.",
+  "newConfigurationDetails": "* Submits each action through an action tool. † One seed; all other configurations have 5 seeds. (1024): reasoning capped at 1024 tokens; (thinking), (low), (medium), (high): reasoning effort.",
+  "acceptedSnapshotPreserved": true,
+  "remainingWork": "Map action-tool interface, 1 versus 5 seeds, reasoning limits and 100 versus 500 steps into separate explicit configuration/protocol fields before importing. Existing importer assumes aligned 40-row overview/detail tables and lacks these distinctions.",
+  "scoreDate": "Source does not publish a result date; do not substitute retrieval time.",
+  "evidence": "tales-candidate-evidence.json"
+}

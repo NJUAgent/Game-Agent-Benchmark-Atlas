@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/Minigrid/commits/f03253d4165ff7726da50349ffcb6da45461eba5",
+    "retrievedAt": "2026-12-14T02:03:32.444867+00:00",
+    "sha256": "45f2a99ab33a13b331ba49edf1375f941cf5a13a8e9c6a91cb7e235963af528e",
+    "status": 200,
+    "commit": "f03253d4165ff7726da50349ffcb6da45461eba5",
+    "readmePatch": "@@ -5,7 +5,11 @@\n [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)\n \n <p align=\"center\">\n-    <a href = \"https://minigrid.farama.org/\" target = \"_blank\" > <img src=\"https://raw.githubusercontent.com/Farama-Foundation/Minigrid/main/readme-logo-grey.png\" width=\"500px\"/> </a>\n+    <a href = \"https://minigrid.farama.org/\" target = \"_blank\" > <picture>\n+      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/_static/img/minigrid-text-transparent-white.png\">\n+      <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/_static/img/minigrid-text-transparent.png\">\n+      <img alt=\"Minigrid\" src=\"https://raw.githubusercontent.com/Farama-Foundation/Minigrid/main/docs/_static/img/minigrid-text-transparent.png\" width=\"500px\">\n+    </picture> </a>\n </p>\n \n <p align=\"center\">",
+    "result": "Only light/dark-mode logo markup changes; no task, metric or API change."
+  },
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/PettingZoo/commits/7fa79f7f913772c45b68f088647bfb9a782bbcbc",
+    "retrievedAt": "2026-12-14T02:03:32.785035+00:00",
+    "sha256": "d8858ded18809fc240424efb7a04e80814bd7a2d21e733518017f8048b8214c1",
+    "status": 200,
+    "commit": "7fa79f7f913772c45b68f088647bfb9a782bbcbc",
+    "readmePatch": "@@ -1,7 +1,11 @@\n [![Python](https://img.shields.io/pypi/pyversions/pettingzoo.svg)](https://badge.fury.io/py/pettingzoo) [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](https://pre-commit.com/) [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)\n \n <p align=\"center\">\n-    <a href = \"https://pettingzoo.farama.org/\" target = \"_blank\"><img src=\"https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/main/readme-logo-grey.png\" width=\"500px\"/> </a>\n+    <a href = \"https://pettingzoo.farama.org/\" target = \"_blank\"><picture>\n+      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/_static/img/pettingzoo-text-transparent-white.png\">\n+      <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/_static/img/pettingzoo-text-transparent.png\">\n+      <img alt=\"PettingZoo\" src=\"https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/main/docs/_static/img/pettingzoo-text-transparent.png\" width=\"500px\">\n+    </picture> </a>\n </p>\n \n PettingZoo is a Python library for conducting research in multi-agent reinforcement learning, akin to a multi-agent version of [Gymnasium](https://github.com/Farama-Foundation/Gymnasium).",
+    "result": "Only light/dark-mode logo markup changes; no task, metric or API change."
+  }
+]

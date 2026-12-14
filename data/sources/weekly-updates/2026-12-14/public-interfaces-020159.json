@@ -1,0 +1,346 @@
+{
+  "checkedAt": "2026-12-14T02:01:59.888358+00:00",
+  "scope": "Kaggle Game Arena five tracks and TextArena Balanced Subset; not the entire weekly stream",
+  "status": "complete",
+  "sources": [
+    {
+      "source": "game-arena",
+      "checkedAt": "2026-12-14T02:01:59.888358+00:00",
+      "status": "unchanged",
+      "changed": false,
+      "rows": 46,
+      "cellsCrossChecked": 138,
+      "resultUpdatedAt": "2026-11-24T16:04:29.0217464Z",
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
+          "request": {
+            "benchmarkIdentifier": {
+              "slugIdentifier": {
+                "ownerSlug": "kaggle",
+                "benchmarkSlug": "game-arena"
+              }
+            },
+            "versionIdentifier": {
+              "latestVisibleSelector": {
+                "parentBenchmarkIdentifier": {
+                  "slugIdentifier": {
+                    "ownerSlug": "kaggle",
+                    "benchmarkSlug": "game-arena"
+                  }
+                }
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:37.553Z",
+          "decodedJsonSha256": "6c43cd18a772fc96ef680655610c032e6d3415e9add928396577ae6ae834918c"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
+          "request": {
+            "versionIdentifier": {
+              "versionIdSelector": {
+                "id": 31
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:37.819Z",
+          "decodedJsonSha256": "6c80b5a07637c190c3c1e82810ef7348cffea6f85f97701819ab24c10a2dfb04"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
+          "request": {
+            "benchmarkVersionIdentifier": {
+              "versionIdSelector": {
+                "id": 31
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:38.105Z",
+          "decodedJsonSha256": "ed27fe6b5ddb1c8551bf5d9526b31d286a4e7619593bb6ebf2ac3b4625fba3b3"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/leaderboard",
+          "request": null,
+          "capturedAt": "2026-12-14T02:01:39.149Z",
+          "decodedJsonSha256": "ea1836b1740d7ae5b36aa869c07afb51b2ac055cc3f76becf2bde2e5d384c988"
+        }
+      ]
+    },
+    {
+      "source": "chess-text",
+      "checkedAt": "2026-12-14T02:01:59.888358+00:00",
+      "status": "unchanged",
+      "changed": false,
+      "rows": 46,
+      "cellsCrossChecked": 138,
+      "resultUpdatedAt": "2026-11-24T16:04:13.4746761Z",
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
+          "request": {
+            "benchmarkIdentifier": {
+              "slugIdentifier": {
+                "ownerSlug": "kaggle",
+                "benchmarkSlug": "chess-text"
+              }
+            },
+            "versionIdentifier": {
+              "latestVisibleSelector": {
+                "parentBenchmarkIdentifier": {
+                  "slugIdentifier": {
+                    "ownerSlug": "kaggle",
+                    "benchmarkSlug": "chess-text"
+                  }
+                }
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:41.163Z",
+          "decodedJsonSha256": "b20d606377f0fe3d95a7f1495a9ffcd14a73f21a0ef2da4997b7be81b4ceab79"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
+          "request": {
+            "versionIdentifier": {
+              "versionIdSelector": {
+                "id": 349
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:41.608Z",
+          "decodedJsonSha256": "70df6bc4549ab9acc2e825eeb2da1b2aeac82a8b1bcce92fb35a1abff1a203cb"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
+          "request": {
+            "benchmarkVersionIdentifier": {
+              "versionIdSelector": {
+                "id": 349
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:41.876Z",
+          "decodedJsonSha256": "ea28132fb8c20434fc7beb3ca9d83a24fc6a4d4e69b6a653872f99966d6cfbcd"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/chess-text/leaderboard",
+          "request": null,
+          "capturedAt": "2026-12-14T02:01:42.251Z",
+          "decodedJsonSha256": "9f24c7181dc52e524c01c687f44496ce62dee5a091a251c21f2a250d33c7dbf6"
+        }
+      ]
+    },
+    {
+      "source": "go",
+      "checkedAt": "2026-12-14T02:01:59.888358+00:00",
+      "status": "unchanged",
+      "changed": false,
+      "rows": 43,
+      "cellsCrossChecked": 129,
+      "resultUpdatedAt": "2026-11-24T15:59:30.178555Z",
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
+          "request": {
+            "benchmarkIdentifier": {
+              "slugIdentifier": {
+                "ownerSlug": "kaggle",
+                "benchmarkSlug": "go"
+              }
+            },
+            "versionIdentifier": {
+              "latestVisibleSelector": {
+                "parentBenchmarkIdentifier": {
+                  "slugIdentifier": {
+                    "ownerSlug": "kaggle",
+                    "benchmarkSlug": "go"
+                  }
+                }
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:42.751Z",
+          "decodedJsonSha256": "e10f12027b1e9fbdc49081ccb246245170ad107812325645eafddbc4ee5b1fc8"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
+          "request": {
+            "versionIdentifier": {
+              "versionIdSelector": {
+                "id": 6258
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:43.016Z",
+          "decodedJsonSha256": "70fb1debe102a73d6e0ba2b987af0b74defcc0365bbf99f632a0623b5b1aeeff"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
+          "request": {
+            "benchmarkVersionIdentifier": {
+              "versionIdSelector": {
+                "id": 6258
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:43.287Z",
+          "decodedJsonSha256": "fb5a3c7319a2d2ece4457d1a921d56a66a293278fe25341e5274f07b5dddfbe6"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/go/leaderboard",
+          "request": null,
+          "capturedAt": "2026-12-14T02:01:43.707Z",
+          "decodedJsonSha256": "bb9c3e78878a7dd2e76c347c7727be0ea452ebe7566a9c26b28427038f5d2e34"
+        }
+      ]
+    },
+    {
+      "source": "poker-heads-up",
+      "checkedAt": "2026-12-14T02:01:59.888358+00:00",
+      "status": "unchanged",
+      "changed": false,
+      "rows": 31,
+      "cellsCrossChecked": 93,
+      "resultUpdatedAt": "2026-10-08T17:19:03.888717700Z",
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
+          "request": {
+            "benchmarkIdentifier": {
+              "slugIdentifier": {
+                "ownerSlug": "kaggle",
+                "benchmarkSlug": "poker-heads-up"
+              }
+            },
+            "versionIdentifier": {
+              "latestVisibleSelector": {
+                "parentBenchmarkIdentifier": {
+                  "slugIdentifier": {
+                    "ownerSlug": "kaggle",
+                    "benchmarkSlug": "poker-heads-up"
+                  }
+                }
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:44.231Z",
+          "decodedJsonSha256": "cf951da736125b418ce00d1504e6db121c7353dae9fbe9d20eb86c36d87a5554"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
+          "request": {
+            "versionIdentifier": {
+              "versionIdSelector": {
+                "id": 180
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:44.752Z",
+          "decodedJsonSha256": "bbc2465c90b7c3073664fbb580f27c4c63c70e5823f2dc71a7509575539a087a"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
+          "request": {
+            "benchmarkVersionIdentifier": {
+              "versionIdSelector": {
+                "id": 180
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:45.022Z",
+          "decodedJsonSha256": "abcdbcff7c8577d8e9b03461387967a5f0a048c90e3f5f3835f91d292342697c"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/poker-heads-up/leaderboard",
+          "request": null,
+          "capturedAt": "2026-12-14T02:01:45.417Z",
+          "decodedJsonSha256": "828f4fa7bf292e82ac5194edc92ba5a4311673c39ba7b5d341817b9f765dc1ff"
+        }
+      ]
+    },
+    {
+      "source": "werewolf",
+      "checkedAt": "2026-12-14T02:01:59.888358+00:00",
+      "status": "unchanged",
+      "changed": false,
+      "rows": 8,
+      "cellsCrossChecked": 24,
+      "resultUpdatedAt": "2026-06-12T20:27:26.299960500Z",
+      "evidence": [
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
+          "request": {
+            "benchmarkIdentifier": {
+              "slugIdentifier": {
+                "ownerSlug": "kaggle",
+                "benchmarkSlug": "werewolf"
+              }
+            },
+            "versionIdentifier": {
+              "latestVisibleSelector": {
+                "parentBenchmarkIdentifier": {
+                  "slugIdentifier": {
+                    "ownerSlug": "kaggle",
+                    "benchmarkSlug": "werewolf"
+                  }
+                }
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:45.801Z",
+          "decodedJsonSha256": "3a79612ed3a1c93c59ff15afe660b129d63fa8d6c20433883262da214f9b1e0d"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
+          "request": {
+            "versionIdentifier": {
+              "versionIdSelector": {
+                "id": 443
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:46.071Z",
+          "decodedJsonSha256": "eb7b25979b370123f0004edc30041004596ae117b1774149f899094218783895"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
+          "request": {
+            "benchmarkVersionIdentifier": {
+              "versionIdSelector": {
+                "id": 443
+              }
+            }
+          },
+          "capturedAt": "2026-12-14T02:01:46.340Z",
+          "decodedJsonSha256": "2fdc6a16dae60d43a2ff059e49fce66e3c4033335730346cff4e6567e898447b"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/werewolf/leaderboard",
+          "request": null,
+          "capturedAt": "2026-12-14T02:01:46.735Z",
+          "decodedJsonSha256": "43f993ba3a6bf087d19e0a29fdeeae779d215ec0205de77d474b0089f943348d"
+        }
+      ]
+    },
+    {
+      "source": "textarena",
+      "checkedAt": "2026-12-14T02:01:59.888358+00:00",
+      "status": "unchanged",
+      "changed": false,
+      "rows": 21,
+      "activeModels": 0,
+      "resultUpdatedAt": null,
+      "evidence": [
+        {
+          "url": "https://fvorekucgyfzxckhamrh.supabase.co/rest/v1/rpc/get_leaderboard_from_mv_trueskill_humans_models",
+          "request": {
+            "skill_subset": "Balanced Subset"
+          },
+          "capturedAt": "2026-12-14T02:01:58.466Z",
+          "decodedJsonSha256": "8b15f98b8e5d8c5c3858a152480eb6d7bfe253b8f4c13df8ebb9624666cf493f"
+        }
+      ]
+    }
+  ]
+}

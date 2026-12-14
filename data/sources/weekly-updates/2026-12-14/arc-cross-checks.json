@@ -1,0 +1,89 @@
+{
+  "requests": [
+    {
+      "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard",
+      "request": {
+        "competitionId": 133468,
+        "leaderboardType": "public"
+      },
+      "status": 200,
+      "checkedAt": "2026-12-14T02:03:11.072Z",
+      "rows": 4926,
+      "scoresSha256": "a4c196e1471bc3178f8c6c2786d8deb9768c2da66b70baf0926d26630482b39c",
+      "scoreResult": "unchanged",
+      "metadataOnlyChanges": [
+        {
+          "teamId": 15502240,
+          "fields": [
+            "teamName"
+          ]
+        },
+        {
+          "teamId": 17068591,
+          "fields": [
+            "teamName"
+          ]
+        },
+        {
+          "teamId": 16017402,
+          "fields": [
+            "teamName"
+          ]
+        },
+        {
+          "teamId": 17173507,
+          "fields": [
+            "teamName"
+          ]
+        },
+        {
+          "teamId": 15492312,
+          "fields": [
+            "teamName"
+          ]
+        },
+        {
+          "teamId": 16805955,
+          "fields": [
+            "teamName"
+          ]
+        },
+        {
+          "teamId": 17074270,
+          "fields": [
+            "teamName"
+          ]
+        },
+        {
+          "teamId": 15863353,
+          "fields": [
+            "teamName"
+          ]
+        }
+      ],
+      "acceptedSnapshotPreserved": true
+    },
+    {
+      "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard",
+      "request": {
+        "competitionId": 133468,
+        "leaderboardType": "private"
+      },
+      "status": 200,
+      "checkedAt": "2026-12-14T02:03:13.121Z",
+      "rows": 4926,
+      "scoresSha256": "8fe74fd7b074a322ed2622b311c419887bf3320ab0d97b6ada3510eb1b179e7e",
+      "scoreResult": "unchanged",
+      "metadataOnlyChanges": [
+        {
+          "teamId": 17173507,
+          "fields": [
+            "teamName"
+          ]
+        }
+      ],
+      "acceptedSnapshotPreserved": true
+    }
+  ],
+  "result": "Public and final private score/rank arrays match accepted captures. Requests agree. Accepted snapshots and dates retained."
+}

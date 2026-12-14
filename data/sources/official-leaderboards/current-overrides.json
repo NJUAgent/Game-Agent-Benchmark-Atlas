@@ -12,12 +12,11 @@
     "sourceSha256": "b3f1b315bec276aaf7d5e6eb8e5508383606ec972d22f998606b08b8fef95f29"
   },
   "sc2-recap.json": {
-    "path": "data/sources/official-leaderboards/2026-12-07/sc2-recap.json",
+    "path": "data/sources/official-leaderboards/2026-12-14/sc2-recap.json",
     "url": "https://aiarenarecap.com/api/ladder.json",
-    "capturedAt": "2026-12-07T01:57:52.774876+00:00",
-    "sourceSha256": "ce385cbf3d996c1d0232c71a8c324980baf6ff64db32c170a377b04eaa7408f4",
-    "mirrorSyncedAt": "2026-12-07T01:57:00Z",
-    "mirrorSyncedAtPrecision": "minute; rendered source page"
+    "capturedAt": "2026-12-14T02:02:17.892157+00:00",
+    "sourceSha256": "f1bba920fdf6c35d858d9310dcfd8ba34952881f4e228b0396af77c67b9a0c22",
+    "mirrorSyncedAt": "2026-12-14T01:58:00Z"
   },
   "kaggle-meta.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",

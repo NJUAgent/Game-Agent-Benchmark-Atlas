@@ -136,8 +136,10 @@ body[data-view] .footer { margin-top:56px; padding-block:24px; color:#737c6a; bo
  body[data-view] .site-header { height:auto; min-height:98px; position:relative; }
  body[data-view] .header-inner { height:auto; min-height:98px; flex-wrap:wrap; gap:10px 14px; padding-block:12px 0; }
  body[data-view] .header-inner .brand { flex:1; }
- body[data-view] .header-inner nav { order:5; width:100%; justify-content:space-between; gap:10px; margin:0; }
- body[data-view] .nav-link { padding:10px 0; font-size:13px; }
+ body[data-view] .header-inner nav { order:5; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); width:100%; gap:10px; margin:0; }
+ body[data-view] .nav-link { min-width:0; padding:10px 0; font-size:13px; line-height:1.5; white-space:normal; overflow-wrap:anywhere; }
+ body[data-view] .nav-arena { margin-left:0; }
+ body[data-view] .nav-arena:before { display:none; }
  body[data-view] .nav-secondary { display:none; }
  body[data-view] .header-actions { margin-left:auto; }
  body[data-view] .header-compare>span:not(#compare-count) { display:none; }

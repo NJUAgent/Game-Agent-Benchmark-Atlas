@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-12-14T02:12:07.164Z",
+  "checks": [
+    {
+      "url": "http://127.0.0.1:4327/?lang=zh&view=arena&arenaPanel=leaderboards&arenaBoard=sc2-ai-arena",
+      "rows": 20,
+      "first": "1AtlasZ2,35492.471,301展开",
+      "date": "成绩更新时间最近对局时间待核实",
+      "tracks": 12,
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation research分类方法最后核查 · 2026-11-01累计访问排行榜同步更新待完成每周一 10:00 · 北京时间最近完成 2026/11/16 10:18"
+    },
+    {
+      "url": "http://127.0.0.1:4327/?lang=zh&view=arena&arenaPanel=leaderboards&arenaBoard=sc2-division-12&arenaMetric=overall",
+      "rows": 21,
+      "first": "219Mothman-XR1,41939.11854展开",
+      "date": "成绩更新时间最近对局时间待核实",
+      "tracks": 12,
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation research分类方法最后核查 · 2026-11-01累计访问排行榜同步更新待完成每周一 10:00 · 北京时间最近完成 2026/11/16 10:18"
+    },
+    {
+      "url": "http://127.0.0.1:4327/?lang=zh&view=arena&arenaPanel=leaderboards&arenaBoard=tales",
+      "rows": 40,
+      "first": "1o3 (medium)Reasoning58.7%展开",
+      "date": "成绩更新时间来源未公布",
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation research分类方法最后核查 · 2026-11-01累计访问排行榜同步更新待完成每周一 10:00 · 北京时间最近完成 2026/11/16 10:18"
+    },
+    {
+      "url": "http://127.0.0.1:4327/?lang=zh&view=arena&arenaPanel=leaderboards&arenaBoard=duellab-gamebench2",
+      "rows": 50,
+      "first": "1Claude Fable 5.2Overall Models95.011.89916,158展开",
+      "date": "成绩数据更新2026-11-24 UTC",
+      "tracks": 5,
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation research分类方法最后核查 · 2026-11-01累计访问排行榜同步更新待完成每周一 10:00 · 北京时间最近完成 2026/11/16 10:18"
+    },
+    {
+      "url": "http://127.0.0.1:4327/?lang=zh&view=arena&arenaPanel=leaderboards&arenaBoard=chessbench-all",
+      "rows": 32,
+      "first": "1Gemini 4 Argonmedium2170.370.40770展开",
+      "date": "成绩数据更新2026-10-26 UTC",
+      "tracks": 2,
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation research分类方法最后核查 · 2026-11-01累计访问排行榜同步更新待完成每周一 10:00 · 北京时间最近完成 2026/11/16 10:18"
+    },
+    {
+      "url": "http://127.0.0.1:4327/?lang=zh&view=arena&arenaPanel=leaderboards&arenaBoard=arc-agi3-2026-final",
+      "rows": 50,
+      "first": "1Tufa Labs72.56展开",
+      "date": "最终成绩公布2026-12-04",
+      "tracks": 2,
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation research分类方法最后核查 · 2026-11-01累计访问排行榜同步更新待完成每周一 10:00 · 北京时间最近完成 2026/11/16 10:18"
+    },
+    {
+      "url": "http://127.0.0.1:4327/?lang=en&view=arena&arenaPanel=leaderboards&arenaBoard=sc2-division-12",
+      "rows": 21,
+      "first": "219Mothman-XR1,41939.11854View",
+      "date": "Results updatedLatest match date unverified",
+      "tracks": 12,
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation researchMethodsLAST REVIEWED · 2026-11-01Total visitsLeaderboard syncUpdate pendingMondays 10:00 · UTC+8Last completed 16/11/2026, 10:18"
+    },
+    {
+      "url": "http://127.0.0.1:4327/?lang=zh&view=explore&catalog=archives",
+      "rows": 0,
+      "overflow": false,
+      "footer": "Game Agent Benchmark AtlasGame-agent evaluation research分类方法最后核查 · 2026-11-01累计访问Benchmark 同步更新待完成每周一 10:00 · 北京时间最近完成 2026/12/07 10:06"
+    }
+  ],
+  "errors": []
+}

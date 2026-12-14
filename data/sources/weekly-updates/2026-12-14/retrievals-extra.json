@@ -1,0 +1,67 @@
+[
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261212-c79058b7ec9c/release-manifest.json",
+    "startedAt": "2026-12-14T02:02:59.077143+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261212-c79058b7ec9c/release-manifest.json",
+    "contentType": "application/json",
+    "lastModified": null,
+    "sha256": "00b26c5e9f92e1afda03a65411cbb5007a5ae2fa4533f0da6e50ec4d581b2495",
+    "bytes": 372579,
+    "retrievedAt": "2026-12-14T02:03:00.313829+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261212-c79058b7ec9c/leaderboard.csv",
+    "startedAt": "2026-12-14T02:02:59.077950+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261212-c79058b7ec9c/leaderboard.csv",
+    "contentType": "text/csv; charset=utf-8",
+    "lastModified": null,
+    "sha256": "0e803c81f51eec8f1d1664be9a12d0ad4fbaac051d25bff5594542cf6be5791f",
+    "bytes": 12384869,
+    "retrievedAt": "2026-12-14T02:03:02.450114+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261212-c79058b7ec9c/data-dictionary",
+    "startedAt": "2026-12-14T02:02:59.078195+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261212-c79058b7ec9c/data-dictionary",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "e18023110b4e4fbe0e28de1e6e9dee9e79dc2900c92bb66f43d42c57e80daeb9",
+    "bytes": 78624,
+    "retrievedAt": "2026-12-14T02:02:59.855622+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/Minigrid/commits?path=README.md&since=2026-12-07T00:00:00Z&per_page=5",
+    "startedAt": "2026-12-14T02:02:59.078367+00:00",
+    "status": 200,
+    "finalUrl": "https://api.github.com/repos/Farama-Foundation/Minigrid/commits?path=README.md&since=2026-12-07T00:00:00Z&per_page=5",
+    "contentType": "application/json; charset=utf-8",
+    "lastModified": "Tue, 08 Dec 2026 19:22:57 GMT",
+    "sha256": "eb2ddafe519389120afb9ae26430340b8bf07f72053d90306de554b2da9c12db",
+    "bytes": 4537,
+    "retrievedAt": "2026-12-14T02:02:59.788882+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://api.github.com/repos/Farama-Foundation/PettingZoo/commits?path=README.md&since=2026-12-07T00:00:00Z&per_page=5",
+    "startedAt": "2026-12-14T02:02:59.078495+00:00",
+    "status": 200,
+    "finalUrl": "https://api.github.com/repos/Farama-Foundation/PettingZoo/commits?path=README.md&since=2026-12-07T00:00:00Z&per_page=5",
+    "contentType": "application/json; charset=utf-8",
+    "lastModified": "Tue, 08 Dec 2026 19:21:55 GMT",
+    "sha256": "c3405c680e6af0c85f5213bd4c5be6a0fa4dada6568e3b576fe213f02b22a5ca",
+    "bytes": 4553,
+    "retrievedAt": "2026-12-14T02:02:59.743351+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  }
+]
